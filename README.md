@@ -6,7 +6,7 @@ Research a topic, review the evidence, record your script, and edit your take in
 
 **[⬇ Download Footnote for Apple Silicon](https://github.com/roshaninfordham/footnote-downloads/releases/latest/download/Footnote-macOS-arm64.dmg)**
 
-[![Total installer downloads](https://img.shields.io/github/downloads/roshaninfordham/footnote-downloads/total/Footnote-macOS-arm64.dmg?label=Installer%20downloads)](https://github.com/roshaninfordham/footnote-downloads/releases)
+[![Total release asset downloads](https://img.shields.io/github/downloads/roshaninfordham/footnote-downloads/total?label=Release%20downloads)](https://github.com/roshaninfordham/footnote-downloads/releases)
 
 ### Install v0.3.6
 
