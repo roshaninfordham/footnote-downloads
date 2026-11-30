@@ -4,7 +4,9 @@
 
 Research a topic, review the evidence, record your script, and edit your take in one local studio. Your scripts, recordings, and connections stay in your Footnote folder.
 
-**[Download Footnote for Apple Silicon](https://github.com/roshaninfordham/footnote-downloads/releases/latest/download/Footnote-macOS-arm64.dmg)** · [Download counts and release details](https://api.github.com/repos/roshaninfordham/footnote-downloads/releases/latest)
+**[⬇ Download Footnote for Apple Silicon](https://github.com/roshaninfordham/footnote-downloads/releases/latest/download/Footnote-macOS-arm64.dmg)**
+
+[![Total installer downloads](https://img.shields.io/github/downloads/roshaninfordham/footnote-downloads/total/Footnote-macOS-arm64.dmg?label=Installer%20downloads)](https://github.com/roshaninfordham/footnote-downloads/releases)
 
 ### Install v0.3.6
 
@@ -17,3 +19,8 @@ Research a topic, review the evidence, record your script, and edit your take in
 Keep your existing Footnote folder when installing a newer copy. It contains your sessions and keys.
 
 [Send feedback or report a problem](https://github.com/roshaninfordham/footnote-downloads/issues/new). Feedback here is public. Omit API keys, recordings, and client or patient information.
+
+
+If Footnote helps you make a video, [star the Footnote download repository](https://github.com/roshaninfordham/footnote-downloads). Sign in to GitHub and select **Star** at the top of the repository.
+
+For private feedback or questions, [reach Roshan Sharma on LinkedIn](https://www.linkedin.com/in/roshansharmaofficial).
