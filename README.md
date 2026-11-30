@@ -1,6 +1,8 @@
 <img src="icon.svg" width="72" alt="Footnote Studio">
 
-# Footnote Studio for Mac
+# Footnote Studio for Mac · Early beta
+
+**v0.3.6 is an early beta for Apple Silicon Macs.** Expect rough edges. Try your first recording with a sample project and keep a copy of any original footage.
 
 Research a topic, review the evidence, record your script, and edit your take in one local studio. Your scripts, recordings, and connections stay in your Footnote folder.
 
