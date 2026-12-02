@@ -6,9 +6,9 @@
 
 Research a topic, review the evidence, record your script, and edit your take in one local studio. Your scripts, recordings, and connections stay in your Footnote folder.
 
-**[⬇ Download Footnote for Apple Silicon](https://github.com/roshaninfordham/footnote-downloads/releases/latest/download/Footnote-macOS-arm64.dmg)**
+**[⬇ Download Footnote for Apple Silicon](https://github.com/roshanoss/footnote-downloads/releases/latest/download/Footnote-macOS-arm64.dmg)**
 
-[![v0.3.7 installer downloads](https://img.shields.io/github/downloads/roshaninfordham/footnote-downloads/v0.3.7/Footnote-macOS-arm64.dmg?label=v0.3.7%20installer%20downloads)](https://github.com/roshaninfordham/footnote-downloads/releases)
+[![v0.3.7 installer downloads](https://img.shields.io/github/downloads/roshanoss/footnote-downloads/v0.3.7/Footnote-macOS-arm64.dmg?label=v0.3.7%20installer%20downloads)](https://github.com/roshanoss/footnote-downloads/releases)
 
 ### New in v0.3.7
 
@@ -24,11 +24,11 @@ Follow a five-screen creator walkthrough, choose Healthcare or Finance in topic 
 
 For upgrades, copy the new version into a separate folder. Save your work and stop the old service before opening the new copy. Your existing sessions and keys stay in their original folder. From v0.3.7, compatible signed engine updates can be staged and activated on restart. Moving from v0.3.6 and upgrading the native app require the full installer. See **Runtime/Agent setup.md** for Claude Code and Codex setup.
 
-[Send feedback or report a problem](https://github.com/roshaninfordham/footnote-downloads/issues/new). Feedback here is public. Omit API keys, recordings, and client or patient information.
+[Send feedback or report a problem](https://github.com/roshanoss/footnote-downloads/issues/new). Feedback here is public. Omit API keys, recordings, and client or patient information.
 
 
-If Footnote helps you make a video, [star the Footnote download repository](https://github.com/roshaninfordham/footnote-downloads). Sign in to GitHub and select **Star** at the top of the repository.
+If Footnote helps you make a video, [star the Footnote download repository](https://github.com/roshanoss/footnote-downloads). Sign in to GitHub and select **Star** at the top of the repository.
 
 For private feedback or questions, [reach Roshan Sharma on LinkedIn](https://www.linkedin.com/in/roshansharmaofficial).
 
-[Read the changelog](CHANGELOG.md) · [Open the latest release](https://github.com/roshaninfordham/footnote-downloads/releases/latest)
+[Read the changelog](CHANGELOG.md) · [Open the latest release](https://github.com/roshanoss/footnote-downloads/releases/latest)
